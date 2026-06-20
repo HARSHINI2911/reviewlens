@@ -1,0 +1,32 @@
+.glow-cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  pointer-events: none;
+  z-index: 9999;
+  border-radius: 50%;
+  translate: -50% -50%;
+  mix-blend-mode: screen;
+}
+
+.glow-cursor--outer {
+  width: 40px;
+  height: 40px;
+  background: radial-gradient(
+    circle,
+    rgba(255, 107, 53, 0.45) 0%,
+    rgba(255, 60, 172, 0.25) 45%,
+    transparent 70%
+  );
+  filter: blur(2px);
+}
+
+.glow-cursor--inner {
+  width: 8px;
+  height: 8px;
+  background: #fff;
+  box-shadow:
+    0 0 12px rgba(255, 107, 53, 0.9),
+    0 0 24px rgba(255, 60, 172, 0.6),
+    0 0 40px rgba(120, 75, 160, 0.4);
+}
